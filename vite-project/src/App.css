@@ -436,3 +436,8 @@ h1 span {
     left: 0.5rem !important;
   }
 }
+
+.site-footer .container {
+  justify-content: center;
+  text-align: center;
+}
