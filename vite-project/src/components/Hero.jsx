@@ -1,7 +1,9 @@
+import { useState } from 'react'
 import Icon from './Icon'
 import Reveal from './Reveal'
 
 export default function Hero({ portfolio }) {
+  const [imageLoaded, setImageLoaded] = useState(false)
   const displayName = portfolio.name.replace(/^Hi,?\s*I['’]m\s*/i, '')
 
   return (
@@ -28,7 +30,19 @@ export default function Hero({ portfolio }) {
         <Reveal className="hero-visual" delay={160}>
           <div className="portrait-wrap">
             <div className="portrait-glow" />
-            <img src="/assets/myimage.png" alt={`${portfolio.name} portrait`} className="portrait" />
+            {!imageLoaded && (
+              <div className="portrait-loader" aria-live="polite">
+                <div className="portrait-loader-ring" aria-hidden="true" />
+                <span className="portrait-loader-text">Wait, I&apos;m coming...</span>
+              </div>
+            )}
+            <img
+              src="/assets/myimage.png"
+              alt={`${portfolio.name} portrait`}
+              className={`portrait ${imageLoaded ? 'is-loaded' : 'is-loading'}`}
+              onLoad={() => setImageLoaded(true)}
+              onError={() => setImageLoaded(true)}
+            />
             <div className="floating-card floating-card-top"><span className="floating-icon"><Icon name="robot" /></span><span><small>Focus</small><strong>Robotics + AI</strong></span></div>
             <div className="floating-card floating-card-bottom"><span className="floating-icon"><Icon name="code" /></span><span><small>Core Stack</small><strong>ROS2 · Edge AI · Web</strong></span></div>
           </div>
