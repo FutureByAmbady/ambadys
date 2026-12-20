@@ -75,6 +75,17 @@ export const portfolio = {
       linkLabel: 'View on GitHub',
     },
     {
+      title: 'Aphid Customer Dashboard',
+      category: 'Agri-Tech & Full-Stack',
+      image: '/assets/aphid-dashboard.jpg',
+      alt: 'Aphid Customer Dashboard for real-time field monitoring',
+      description:
+        'Real-time customer telemetry and pest-analytics dashboard for the Smart Aphid Monitoring System, visualizing live trap captures, aphid counts, and field alerts.',
+      tags: ['React', 'JavaScript', 'FastAPI', 'Supabase', 'Cloudflare'],
+      href: 'https://github.com/FutureByAmbady/aphidcustomerdashboard',
+      linkLabel: 'View on GitHub',
+    },
+    {
       title: 'CAS-E: Campus Assistant Robot',
       category: 'Robotics & AI',
       image: '/assets/case.jpg',
@@ -117,17 +128,6 @@ export const portfolio = {
       tags: ['Arduino', 'C++', 'Sensors'],
       href: 'https://www.linkedin.com/in/ambady-s-112amb7012/details/projects/',
       linkLabel: 'View on LinkedIn',
-    },
-    {
-      title: 'Aphid Customer Dashboard',
-      category: 'Agri-Tech & Full-Stack',
-      image: '/assets/aphid-dashboard.jpg',
-      alt: 'Aphid Customer Dashboard for real-time field monitoring',
-      description:
-        'Real-time customer telemetry and pest-analytics dashboard for the Smart Aphid Monitoring System, visualizing live trap captures, aphid counts, and field alerts.',
-      tags: ['React', 'JavaScript', 'FastAPI', 'Supabase', 'Cloudflare'],
-      href: 'https://github.com/FutureByAmbady/aphidcustomerdashboard',
-      linkLabel: 'View on GitHub',
     },
   ],
   experience: [
