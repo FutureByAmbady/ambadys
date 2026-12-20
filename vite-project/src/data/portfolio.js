@@ -119,6 +119,17 @@ export const portfolio = {
       linkLabel: 'View on LinkedIn',
     },
     {
+      title: 'Autonomous Search & Find Mission',
+      category: 'ROS2 & Autonomous Navigation',
+      image: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80',
+      alt: 'Autonomous robotics search and navigation mission',
+      description:
+        'End-to-end ROS2 and Gazebo autonomous mission integrating SLAM mapping, TF2 coordinate transforms, and OpenCV visual target detection for search-and-find navigation.',
+      tags: ['ROS2', 'Gazebo', 'SLAM', 'OpenCV', 'TF2', 'Python'],
+      href: 'https://github.com/FutureByAmbady',
+      linkLabel: 'View on GitHub',
+    },
+    {
       title: 'Recipe Discovery Web App',
       category: 'Web Development',
       image: '/assets/recipe.jpg',
