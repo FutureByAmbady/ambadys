@@ -2,7 +2,7 @@
   "private": true,
   "scripts": {
     "dev": "npm --prefix vite-project run dev",
-    "build": "npm --prefix vite-project run build",
+    "build": "npm --prefix vite-project ci && npm --prefix vite-project run build",
     "lint": "npm --prefix vite-project run lint",
     "preview": "npm --prefix vite-project run preview"
   },
