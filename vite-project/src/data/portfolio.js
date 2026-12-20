@@ -121,7 +121,7 @@ export const portfolio = {
     {
       title: 'Aphid Customer Dashboard',
       category: 'Agri-Tech & Full-Stack',
-      image: '/assets/aphid-monitoring.png',
+      image: '/assets/aphid-dashboard.jpg',
       alt: 'Aphid Customer Dashboard for real-time field monitoring',
       description:
         'Real-time customer telemetry and pest-analytics dashboard for the Smart Aphid Monitoring System, visualizing live trap captures, aphid counts, and field alerts.',
