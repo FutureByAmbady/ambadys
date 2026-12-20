@@ -119,26 +119,15 @@ export const portfolio = {
       linkLabel: 'View on LinkedIn',
     },
     {
-      title: 'Autonomous Search & Find Mission',
-      category: 'ROS2 & Autonomous Navigation',
-      image: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80',
-      alt: 'Autonomous robotics search and navigation mission',
+      title: 'Aphid Customer Dashboard',
+      category: 'Agri-Tech & Full-Stack',
+      image: '/assets/aphid-monitoring.png',
+      alt: 'Aphid Customer Dashboard for real-time field monitoring',
       description:
-        'End-to-end ROS2 and Gazebo autonomous mission integrating SLAM mapping, TF2 coordinate transforms, and OpenCV visual target detection for search-and-find navigation.',
-      tags: ['ROS2', 'Gazebo', 'SLAM', 'OpenCV', 'TF2', 'Python'],
-      href: 'https://github.com/FutureByAmbady',
+        'Real-time customer telemetry and pest-analytics dashboard for the Smart Aphid Monitoring System, visualizing live trap captures, aphid counts, and field alerts.',
+      tags: ['React', 'JavaScript', 'FastAPI', 'Supabase', 'Cloudflare'],
+      href: 'https://github.com/FutureByAmbady/aphidcustomerdashboard',
       linkLabel: 'View on GitHub',
-    },
-    {
-      title: 'Recipe Discovery Web App',
-      category: 'Web Development',
-      image: '/assets/recipe.jpg',
-      alt: 'Recipe discovery web application',
-      description:
-        'Responsive recipe-discovery interface with dynamic content loading, search/filtering, and clean mobile-first interaction.',
-      tags: ['HTML', 'CSS', 'JavaScript'],
-      href: 'https://www.linkedin.com/in/ambady-s-112amb7012/details/projects/',
-      linkLabel: 'View on LinkedIn',
     },
   ],
   experience: [
